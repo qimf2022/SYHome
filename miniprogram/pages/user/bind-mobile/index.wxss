@@ -1,0 +1,50 @@
+.block {
+  margin-top: 20rpx;
+  padding: 20rpx;
+}
+
+.label {
+  color: var(--text-secondary);
+  font-size: 24rpx;
+}
+
+.input {
+  margin-top: 10rpx;
+  height: 74rpx;
+  border-bottom: 2rpx solid var(--border-color);
+  font-size: 26rpx;
+}
+
+.code-row {
+  display: flex;
+  align-items: center;
+}
+
+.code-input {
+  flex: 1;
+}
+
+.code-btn {
+  margin-left: 18rpx;
+  width: 200rpx;
+  height: 60rpx;
+  border-radius: 30rpx;
+  border: 2rpx solid var(--brand-primary);
+  color: var(--brand-primary);
+  font-size: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.submit {
+  margin-top: 28rpx;
+  height: 72rpx;
+  border-radius: 36rpx;
+  background: var(--brand-primary);
+  color: #fff;
+  font-size: 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

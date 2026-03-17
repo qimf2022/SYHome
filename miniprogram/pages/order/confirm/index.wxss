@@ -1,0 +1,134 @@
+.page-wrap {
+  padding-bottom: 120rpx;
+}
+
+.address,
+.goods-box,
+.amount-box,
+.remark-box {
+  padding: 20rpx;
+}
+
+.address {
+  margin-top: 16rpx;
+}
+
+.name-row {
+  font-size: 28rpx;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.detail {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: var(--text-secondary);
+}
+
+.empty-address {
+  color: var(--text-muted);
+  font-size: 24rpx;
+}
+
+.goods-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.goods-item:last-child {
+  margin-bottom: 0;
+}
+
+.cover {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 8rpx;
+  margin-right: 14rpx;
+}
+
+.meta {
+  flex: 1;
+}
+
+.title {
+  font-size: 26rpx;
+  color: var(--text-primary);
+}
+
+.spec,
+.qty {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: var(--text-muted);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12rpx;
+  color: var(--text-secondary);
+  font-size: 24rpx;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.row.total {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.label {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+}
+
+.remark-input {
+  margin-top: 10rpx;
+  width: 100%;
+  height: 120rpx;
+  font-size: 24rpx;
+}
+
+.submit-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 24rpx calc(env(safe-area-inset-bottom) + 16rpx);
+  box-shadow: 0 -8rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+
+.sum {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+}
+
+.submit-btn,
+.go-btn {
+  height: 68rpx;
+  border-radius: 34rpx;
+  padding: 0 30rpx;
+  background: var(--brand-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+}
+
+.empty-wrap {
+  margin-top: 24rpx;
+  padding: 80rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20rpx;
+}

@@ -1,0 +1,27 @@
+<page-shell>
+  <view class="container">
+    <view class="profile card" bindtap="onTapOrder">
+      <image wx:if="{{profile.avatarUrl}}" class="avatar" src="{{profile.avatarUrl}}" mode="aspectFill" />
+      <view wx:else class="avatar">{{avatarText}}</view>
+
+      <view>
+        <view class="name">{{profile.nickname}}</view>
+        <view class="sub">{{profile.memberLevel}} {{profile.phone ? ('· ' + profile.phone) : '· 未绑定手机号'}}</view>
+      </view>
+    </view>
+
+    <view class="card section-gap assets">
+      <view class="asset-item" wx:for="{{assetCards}}" wx:key="label" data-url="{{item.url}}" bindtap="onTapAsset">
+        <view class="asset-num">{{profile[item.key] || 0}}</view>
+        <view class="asset-label">{{item.label}}</view>
+      </view>
+    </view>
+
+    <view class="card section-gap menu">
+      <view class="item" wx:for="{{menuList}}" wx:key="label" data-url="{{item.url}}" bindtap="onTapMenu">
+        <text>{{item.label}}</text>
+        <text class="arrow">›</text>
+      </view>
+    </view>
+  </view>
+</page-shell>

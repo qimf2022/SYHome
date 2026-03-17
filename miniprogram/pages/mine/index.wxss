@@ -1,0 +1,75 @@
+.profile {
+  margin-top: 24rpx;
+  padding: 24rpx;
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 50%;
+  background: var(--brand-secondary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16rpx;
+  font-size: 30rpx;
+}
+
+.name {
+  font-size: 30rpx;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sub {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: var(--text-muted);
+}
+
+.assets {
+  padding: 20rpx;
+  display: flex;
+}
+
+.asset-item {
+  flex: 1;
+  text-align: center;
+}
+
+.asset-num {
+  color: var(--brand-primary);
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.asset-label {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: var(--text-secondary);
+}
+
+.menu {
+  padding: 0 24rpx;
+}
+
+.item {
+  height: 88rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2rpx solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 26rpx;
+}
+
+.item:last-child {
+  border-bottom: 0;
+}
+
+.arrow {
+  color: var(--text-muted);
+}

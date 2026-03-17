@@ -1,0 +1,7 @@
+<view class="brand card">
+  <view class="logo">YU</view>
+  <view class="meta">
+    <view class="name">{{brandName}}</view>
+    <view class="desc">{{slogan}} · TEL: {{tel}}</view>
+  </view>
+</view>

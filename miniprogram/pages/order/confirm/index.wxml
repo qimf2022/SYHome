@@ -1,0 +1,48 @@
+<page-shell>
+  <view class="container page-wrap">
+    <state-view wx:if="{{pageState === 'loading' || pageState === 'error'}}" state="{{pageState}}" bind:retry="onRetry" />
+
+    <view wx:if="{{pageState === 'empty'}}" class="card empty-wrap">
+      <view class="title">暂无可提交订单商品</view>
+      <view class="go-btn" bindtap="onBackCart">返回购物车</view>
+    </view>
+
+    <view wx:if="{{pageState === 'ready'}}">
+      <view class="card address" bindtap="onChooseAddress">
+        <view wx:if="{{address}}">
+          <view class="name-row">{{address.name}} {{address.phone}}</view>
+          <view class="detail">{{address.province}}{{address.city}}{{address.district}}{{address.detail}}</view>
+        </view>
+        <view wx:else class="empty-address">请选择收货地址</view>
+      </view>
+
+      <view class="card section-gap goods-box">
+        <view class="goods-item" wx:for="{{items}}" wx:key="id">
+          <image class="cover" src="{{item.image}}" mode="aspectFill" />
+          <view class="meta">
+            <view class="title">{{item.title}}</view>
+            <view class="spec">{{item.size}} · {{item.material}}</view>
+            <view class="qty">x{{item.quantity}}</view>
+          </view>
+          <view class="price">¥{{item.price}}</view>
+        </view>
+      </view>
+
+      <view class="card section-gap amount-box">
+        <view class="row"><text>商品金额</text><text>¥{{productAmount}}</text></view>
+        <view class="row"><text>运费</text><text>¥{{freightAmount}}</text></view>
+        <view class="row total"><text>实付金额</text><text>¥{{payAmount}}</text></view>
+      </view>
+
+      <view class="card section-gap remark-box">
+        <view class="label">订单备注</view>
+        <textarea class="remark-input" placeholder="选填，如婚庆急用、工作日收货" maxlength="80" bindinput="onInputRemark" value="{{remark}}" />
+      </view>
+
+      <view class="submit-bar">
+        <view class="sum">合计：<text class="price">¥{{payAmount}}</text></view>
+        <view class="submit-btn" bindtap="onSubmitOrder">提交订单</view>
+      </view>
+    </view>
+  </view>
+</page-shell>

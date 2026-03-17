@@ -1,0 +1,48 @@
+<page-shell>
+  <view class="container cart-page">
+    <state-view wx:if="{{pageState === 'loading' || pageState === 'error'}}" state="{{pageState}}" bind:retry="onRetry" />
+
+    <view wx:if="{{pageState === 'empty'}}" class="card empty-wrap">
+      <view class="icon">🛒</view>
+      <view class="title">购物车还是空的哦</view>
+      <view class="desc">去首页挑选喜欢的家纺商品吧</view>
+      <view class="go-btn" bindtap="onContinueShopping">去逛逛</view>
+    </view>
+
+    <view wx:if="{{pageState === 'ready'}}">
+      <view class="tip card">商品库存有限，请尽快下单</view>
+
+      <view class="list section-gap">
+        <view class="card item" wx:for="{{cartItems}}" wx:key="id">
+          <view class="check {{item.checked ? 'checked' : ''}}" data-id="{{item.id}}" bindtap="onToggleItem">✓</view>
+          <image class="cover" src="{{item.image}}" mode="aspectFill" data-product-id="{{item.productId}}" bindtap="onTapProduct" />
+          <view class="content">
+            <view class="name">{{item.title}}</view>
+            <view class="spec">{{item.size}} · {{item.material}}</view>
+            <view class="bottom">
+              <text class="price">¥{{item.price}}</text>
+              <view class="qty-box">
+                <view class="qty-btn" data-id="{{item.id}}" data-type="dec" bindtap="onChangeQty">-</view>
+                <view class="qty">{{item.quantity}}</view>
+                <view class="qty-btn" data-id="{{item.id}}" data-type="inc" bindtap="onChangeQty">+</view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="action-bar">
+        <view class="all" bindtap="onToggleAll">
+          <view class="check {{allChecked ? 'checked' : ''}}">✓</view>
+          <text>全选</text>
+        </view>
+        <view class="summary">
+          <view>合计：<text class="price">¥{{totalAmount}}</text></view>
+          <view class="sub">已选 {{selectedCount}} 件</view>
+        </view>
+        <view class="delete-btn" bindtap="onDeleteChecked">删除</view>
+        <view class="checkout-btn" bindtap="onGoCheckout">去结算</view>
+      </view>
+    </view>
+  </view>
+</page-shell>

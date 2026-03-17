@@ -1,0 +1,21 @@
+.container {
+  padding: 0 24rpx 24rpx;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+}
+
+.price {
+  color: var(--brand-primary);
+  font-weight: 700;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.section-gap {
+  margin-top: 24rpx;
+}

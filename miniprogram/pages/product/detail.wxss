@@ -1,0 +1,144 @@
+.detail-page {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 120rpx);
+}
+
+.gallery {
+  width: 100%;
+  height: 720rpx;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+}
+
+.price-box {
+  padding: 24rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.origin {
+  margin-left: 8rpx;
+  font-size: 22rpx;
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.section {
+  padding: 24rpx;
+}
+
+.title {
+  font-size: 34rpx;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 8rpx;
+  color: var(--text-secondary);
+  font-size: 24rpx;
+}
+
+.sold {
+  margin-top: 8rpx;
+  color: var(--text-muted);
+  font-size: 22rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.label {
+  margin-top: 18rpx;
+  margin-bottom: 10rpx;
+  color: var(--text-secondary);
+  font-size: 24rpx;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.chip {
+  min-width: 112rpx;
+  height: 56rpx;
+  padding: 0 18rpx;
+  border: 2rpx solid var(--border-color);
+  border-radius: 28rpx;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+}
+
+.chip.active {
+  color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  background: #fff7f6;
+}
+
+.desc {
+  margin-top: 12rpx;
+  color: var(--text-secondary);
+  font-size: 24rpx;
+  line-height: 1.7;
+}
+
+.assistant-text {
+  margin-top: 14rpx;
+  font-size: 23rpx;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.recommend-title {
+  margin-bottom: 12rpx;
+}
+
+.recommend-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+}
+
+.action-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  gap: 16rpx;
+  background: #fff;
+  padding: 16rpx 24rpx calc(env(safe-area-inset-bottom) + 16rpx);
+  box-shadow: 0 -8rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+
+.ghost-btn,
+.primary-btn {
+  flex: 1;
+  height: 78rpx;
+  border-radius: 39rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+}
+
+.ghost-btn {
+  border: 2rpx solid var(--brand-primary);
+  color: var(--brand-primary);
+}
+
+.primary-btn {
+  background: var(--brand-primary);
+  color: #fff;
+}
